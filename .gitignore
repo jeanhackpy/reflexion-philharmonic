@@ -12,3 +12,9 @@ credentials/
 sessions/
 media/
 downloads/
+# Bases de données Neo4j - ne jamais versionner
+neo4j/data/
+neo4j/logs/
+neo4j/import/
+neo4j/plugins/
+neo4j/certificates/
