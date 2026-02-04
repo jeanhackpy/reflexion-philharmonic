@@ -1,0 +1,14 @@
+moltbot/
+supabase/
+searxng/
+n8n/
+assets/
+*.db
+*.sqlite*
+*.log
+.env
+.env.*
+credentials/
+sessions/
+media/
+downloads/
